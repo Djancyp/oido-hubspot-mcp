@@ -1,0 +1,26 @@
+{
+  "name": "oido-hubspot",
+  "version": "1.0.0",
+  "description": "Manage HubSpot CRM records — contacts, companies, deals, notes, tickets, tasks, and custom objects — via MCP, using a Private App access token.",
+  "runtime": "make build",
+  "mcpServers": {
+    "oido-hubspot": {
+      "command": "${extensionPath}/oido-hubspot-mcp",
+      "args": [],
+      "env": {
+        "HUBSPOT_TOKEN": "${HUBSPOT_TOKEN}"
+      }
+    }
+  },
+  "contextFileName": "OIDO.md",
+  "excludeTools": [],
+  "settings": [
+    {
+      "name": "HUBSPOT_TOKEN",
+      "description": "HubSpot Private App access token (Settings → Integrations → Private Apps → your app → Auth)",
+      "defaultValue": "",
+      "type": "string",
+      "sensitive": true
+    }
+  ]
+}
